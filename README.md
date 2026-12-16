@@ -3,6 +3,7 @@
 -  I'm currently studying **Computer Engineering** 
 -  At [SUPSI DTI](https://www.dti.supsi.ch/)
 ### 📚 Some school projects
+- Local VCS MiniGit (simulate Git without diff) [MiniGitProject](https://github.com/matteomaruca0/MiniGitProject)
 - Analysis of meteorological data [WeatherPlotProject](https://github.com/matteomaruca0/WeatherPlotProject)
 - A game for endangered animals [CritterKeepers](https://github.com/matteomaruca0/CritterKeepers)
 ### 🛠️ Projects in progress
